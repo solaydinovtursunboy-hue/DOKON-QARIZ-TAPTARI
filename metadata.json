@@ -1,0 +1,6 @@
+{
+  "name": "Do'kon Qarzdorlik Daftari",
+  "description": "Do'kon egalari uchun tezkor va qulay qarzdorlik hamda to'lovlarni boshqarish daftari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
